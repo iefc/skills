@@ -1,0 +1,6 @@
+# 运行时产物，可能含真实集群与运维数据，不要提交
+__pycache__/
+*.py[cod]
+alarm_events_*.json
+alarm_report_*.html
+alarm_ai_recommendations.json
