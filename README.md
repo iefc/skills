@@ -7,6 +7,7 @@
 | 技能 | 路径 | 说明 |
 |---|---|---|
 | [通用文生视频提示词](text-to-video-prompts/SKILL.md) | `text-to-video-prompts/`（仓库根目录） | 不绑定模型或题材；模糊需求澄清、节拍预算、锚人物、结果证据、时间轴、运镜、设定锁、音源约束与反馈修订 |
+| [告警追踪](alarm-tracking/SKILL.md) | `alarm-tracking/`（仓库根目录） | 从本地 Prometheus（默认 `http://127.0.0.1:9090`）拉取告警并生成分析 HTML 报告。触发包括「告警追踪」「prometheus 告警」 |
 
 ## 目录约定
 
